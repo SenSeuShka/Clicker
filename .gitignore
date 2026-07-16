@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+ClickerData/config/
+ClickerData/cache/
+ClickerData/updates/
+*.ini
+*.bak
+*.tmp
+*.log
+node_modules/

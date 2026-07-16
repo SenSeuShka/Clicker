@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="192" viewBox="0 0 640 192" fill="none">
+  <title>Clicker shop icon atlas</title>
+  <defs>
+    <symbol id="brand" viewBox="0 0 32 32"><path d="M17.6 2.8 5.2 23.4a3.2 3.2 0 0 0 2.7 4.8h16.4a3.2 3.2 0 0 0 2.8-4.8l-2.5-4.2h-6l2.1 3.5H11.5l6.1-10.1 2 3.3h6L20.3 7a3.1 3.1 0 0 0-2.7-1.6Z"/><path d="m13.3 17.5 3.6-5.9.8 5.9h-4.4Z"/></symbol>
+    <symbol id="package" viewBox="0 0 24 24"><path d="m12 2 9 4.5v11L12 22l-9-4.5v-11L12 2Zm0 2.4L6.2 7.3 12 10.2l5.8-2.9L12 4.4Zm-7 5v6.9l6 3v-6.9l-6-3Zm8 9.9 6-3V9.4l-6 3v6.9Z"/></symbol>
+    <symbol id="gift" viewBox="0 0 24 24"><path d="M4 10h7V7.9C9.2 9.1 6.6 8.6 6 6.6 5.4 4.4 8 2.5 9.8 3.8c1 .8 1.7 2.2 2.2 3.2.5-1 1.2-2.4 2.2-3.2C16 2.5 18.6 4.4 18 6.6c-.6 2-3.2 2.5-5 1.3V10h7v4h-1v7H5v-7H4v-4Zm3.9-4.1c.2.7 1.5.7 2.7.8-.7-1.1-1.6-2.1-2.2-1.8-.4.1-.6.6-.5 1Zm8.2 0c.1-.4-.1-.9-.5-1-.6-.3-1.5.7-2.2 1.8 1.2-.1 2.5-.1 2.7-.8ZM7 14v5h4v-5H7Zm6 0v5h4v-5h-4Z"/></symbol>
+    <symbol id="trophy" viewBox="0 0 24 24"><path d="M7 3h10v2h4v4a5 5 0 0 1-5.1 5A6 6 0 0 1 13 16.9V19h4v2H7v-2h4v-2.1A6 6 0 0 1 8.1 14 5 5 0 0 1 3 9V5h4V3Zm0 4H5v2a3 3 0 0 0 2.3 2.9A6 6 0 0 1 7 10V7Zm10 0v3c0 .7-.1 1.3-.3 1.9A3 3 0 0 0 19 9V7h-2Z"/></symbol>
+    <symbol id="medal" viewBox="0 0 24 24"><path d="M7 2h4l1 4 1-4h4l-2 6.2a7 7 0 1 1-6 0L7 2Zm2.7 2 .9 3.1c.9-.2 1.9-.2 2.8 0l.9-3.1h-1.2L12 8.3 10.9 4H9.7ZM12 9a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 2.2 1.1 2.2 2.4.4-1.7 1.7.4 2.4-2.2-1.2-2.2 1.2.4-2.4-1.7-1.7 2.4-.4 1.1-2.2Z"/></symbol>
+    <symbol id="star" viewBox="0 0 24 24"><path d="m12 2.7 2.8 5.7 6.3.9-4.5 4.4 1 6.3-5.6-3-5.6 3 1-6.3-4.5-4.4 6.3-.9L12 2.7Z"/></symbol>
+    <symbol id="crown" viewBox="0 0 24 24"><path d="m3 6 5 4 4-6 4 6 5-4-2 11H5L3 6Zm3.7 9h10.6l.8-4.3-2.5 2-3.6-5.4-3.6 5.4-2.5-2 .8 4.3ZM5 19h14v2H5v-2Z"/></symbol>
+    <symbol id="gem" viewBox="0 0 24 24"><path d="m6 3-4 6 10 12L22 9l-4-6H6Zm1.1 2h3L8 8H5.1l2-3Zm5.8 0h3l2 3H16l-3.1-3Zm-1 1.2L13.7 8H10l1.9-1.8ZM6.3 10h2.2l1.7 6.1L6.3 10Zm4.3 0h2.8L12 17.2 10.6 10Zm4.9 0h2.2l-3.9 6.1 1.7-6.1Z"/></symbol>
+    <symbol id="ticket" viewBox="0 0 24 24"><path d="M3 5h18v5a2 2 0 0 0 0 4v5H3v-5a2 2 0 0 0 0-4V5Zm2 2v2a4 4 0 0 1 0 6v2h14v-2a4 4 0 0 1 0-6V7H5Zm6 1h2v2h-2V8Zm0 3h2v2h-2v-2Zm0 3h2v2h-2v-2Z"/></symbol>
+    <symbol id="rocket" viewBox="0 0 24 24"><path d="M14 3c3-1 5.7-.6 7-.2.4 1.3.8 4-0.2 7l-5.6 5.6-5.8-.8-.8-5.8L14 3Zm1 2-4.3 4.3.5 3.5 3.5.5L19 9c.6-1.7.5-3.4.3-4.3-1-.2-2.6-.3-4.3.3Zm1 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4ZM7 14l3 3-4 4H2v-4l5-3Z"/></symbol>
+    <symbol id="briefcase" viewBox="0 0 24 24"><path d="M8 4h8v3h5a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h5V4Zm2 3h4V6h-4v1ZM4 9v3h7v-1h2v1h7V9H4Zm16 5h-7v1h-2v-1H4v4h16v-4Z"/></symbol>
+    <symbol id="car" viewBox="0 0 24 24"><path d="m5.3 6 1.5-3h10.4l1.5 3H20a2 2 0 0 1 2 2v9h-2v2h-3v-2H7v2H4v-2H2V8a2 2 0 0 1 2-2h1.3Zm2.3 0h8.8l-.5-1H8.1l-.5 1ZM4 9v6h16V9H4Zm3 1a2 2 0 1 1 0 4 2 2 0 0 1 0-4Zm10 0a2 2 0 1 1 0 4 2 2 0 0 1 0-4Z"/></symbol>
+    <symbol id="cart" viewBox="0 0 24 24"><path d="M3 3h3l1 3h14l-2 8H8l.5 2H19v2H7l-3-13H3V3Zm4.5 5 .9 4h9l1-4H7.5ZM9 19a2 2 0 1 1 0 4 2 2 0 0 1 0-4Zm8 0a2 2 0 1 1 0 4 2 2 0 0 1 0-4Z"/></symbol>
+    <symbol id="tag" viewBox="0 0 24 24"><path d="M3 4a1 1 0 0 1 1-1h7l10 10-8 8L3 11V4Zm2 1v5l8 8 5-5-8-8H5Zm3 1a2 2 0 1 1 0 4 2 2 0 0 1 0-4Z"/></symbol>
+    <symbol id="shield" viewBox="0 0 24 24"><path d="M12 2 3 5.8V11c0 5.7 3.8 9.6 9 11 5.2-1.4 9-5.3 9-11V5.8L12 2Zm0 4.1 5 2.1V11c0 3.6-2.1 6.1-5 7.2-2.9-1.1-5-3.6-5-7.2V8.2l5-2.1Z"/></symbol>
+    <symbol id="key" viewBox="0 0 24 24"><path d="M14.5 3a6.5 6.5 0 0 0-5.8 9.4L2 19.1V22h3v-2h3v-3h2.1l1.5-1.5A6.5 6.5 0 1 0 14.5 3Zm3 6a2 2 0 1 1 0-4 2 2 0 0 1 0 4Z"/></symbol>
+    <symbol id="fire" viewBox="0 0 24 24"><path d="M13 2c1 4-2 5-2 8 0 1.7 1.3 2.5 2.5 1.5 1-1.1 1.2-2.7.7-4.2C17.6 9.5 20 12.1 20 16a8 8 0 0 1-16 0c0-4 2.2-8 6.2-11.2-.4 3.1.1 4.2.9 4.5C12.6 7.1 13.1 4.7 13 2Zm-1 12c-2 1.5-3 2.8-3 4a3 3 0 0 0 6 0c0-1.1-.7-2.4-2-3.6 0 1.5-.4 2.4-1.1 2.4-.8 0-1-1-.9-2.8Z"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21S3 15.6 3 8.8A5.8 5.8 0 0 1 12 4a5.8 5.8 0 0 1 9 4.8C21 15.6 12 21 12 21Z"/></symbol>
+    <symbol id="gamepad" viewBox="0 0 24 24"><path d="M7 6h10a6 6 0 0 1 5.7 7.9l-1.2 3.5a3 3 0 0 1-4.7 1.4L14.5 17h-5l-2.3 1.8a3 3 0 0 1-4.7-1.4l-1.2-3.5A6 6 0 0 1 7 6Zm0 2a4 4 0 0 0-3.8 5.3l1.2 3.5a1 1 0 0 0 1.6.5L8.8 15h6.4l2.8 2.3a1 1 0 0 0 1.6-.5l1.2-3.5A4 4 0 0 0 17 8H7Zm0 2h2v2h2v2H9v2H7v-2H5v-2h2v-2Zm9 1h2v2h-2v-2Zm-2 2h2v2h-2v-2Z"/></symbol>
+    <symbol id="wrench" viewBox="0 0 24 24"><path d="M15.5 3a6 6 0 0 0-7.2 7.7L2.6 16.4a2.5 2.5 0 0 0 3.5 3.5l5.7-5.7A6 6 0 0 0 19.7 7l-3.3 3.3-2.7-.7-.7-2.7L16.5 3h-1Zm-11.4 15.5a.7.7 0 1 1 1 0 .7.7 0 0 1-1 0Z"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M4 3h7a3 3 0 0 1 3 3v13a3 3 0 0 0-3-3H4V3Zm9 1.5A3 3 0 0 1 15 3h5v13h-4a3 3 0 0 0-3 3V4.5ZM6 5v9h5c.4 0 .7.1 1 .2V6a1 1 0 0 0-1-1H6Z"/></symbol>
+    <symbol id="flag" viewBox="0 0 24 24"><path d="M5 2h2v2h12l-3 5 3 5H7v8H5V2Zm2 4v6h8.5l-1.8-3 1.8-3H7Z"/></symbol>
+    <symbol id="coin" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 4.2 2 7v10c0 2.8 4.5 5 10 5s10-2.2 10-5V7c0-2.8-4.5-5-10-5Zm0 2c4.7 0 8 1.8 8 3s-3.3 3-8 3-8-1.8-8-3 3.3-3 8-3Zm0 16c-4.7 0-8-1.8-8-3v-1.5c1.8 1.2 4.7 2 8 2s6.2-.8 8-2V17c0 1.2-3.3 3-8 3Zm0-4.5c-4.7 0-8-1.8-8-3V11c1.8 1.2 4.7 2 8 2s6.2-.8 8-2v1.5c0 1.2-3.3 3-8 3Z"/></symbol>
+    <symbol id="bell" viewBox="0 0 24 24"><path d="M12 22a2.5 2.5 0 0 0 2.4-2h-4.8a2.5 2.5 0 0 0 2.4 2Zm7-5-2-2v-5a5 5 0 0 0-4-4.9V3h-2v2.1A5 5 0 0 0 7 10v5l-2 2v1h14v-1Z"/></symbol>
+  </defs>
+  <g fill="#ffffff">
+    <use href="#brand" x="8" y="8" width="48" height="48"/>
+    <use href="#package" x="72" y="8" width="48" height="48"/>
+    <use href="#gift" x="136" y="8" width="48" height="48"/>
+    <use href="#trophy" x="200" y="8" width="48" height="48"/>
+    <use href="#medal" x="264" y="8" width="48" height="48"/>
+    <use href="#star" x="328" y="8" width="48" height="48"/>
+    <use href="#crown" x="392" y="8" width="48" height="48"/>
+    <use href="#gem" x="456" y="8" width="48" height="48"/>
+    <use href="#ticket" x="520" y="8" width="48" height="48"/>
+    <use href="#rocket" x="584" y="8" width="48" height="48"/>
+    <use href="#briefcase" x="8" y="72" width="48" height="48"/>
+    <use href="#car" x="72" y="72" width="48" height="48"/>
+    <use href="#cart" x="136" y="72" width="48" height="48"/>
+    <use href="#tag" x="200" y="72" width="48" height="48"/>
+    <use href="#shield" x="264" y="72" width="48" height="48"/>
+    <use href="#key" x="328" y="72" width="48" height="48"/>
+    <use href="#fire" x="392" y="72" width="48" height="48"/>
+    <use href="#heart" x="456" y="72" width="48" height="48"/>
+    <use href="#gamepad" x="520" y="72" width="48" height="48"/>
+    <use href="#wrench" x="584" y="72" width="48" height="48"/>
+    <use href="#book" x="8" y="136" width="48" height="48"/>
+    <use href="#flag" x="72" y="136" width="48" height="48"/>
+    <use href="#coin" x="136" y="136" width="48" height="48"/>
+    <use href="#bell" x="200" y="136" width="48" height="48"/>
+  </g>
+</svg>

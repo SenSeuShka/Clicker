@@ -1,6 +1,8 @@
 {
   "version": "0.4.0",
-  "download_url": "https://raw.githubusercontent.com/SenSeuShka/Clicker/main/releases/0.4.0/Clicker.luac",
-  "sha256": "cde825b8df8459be6cf54991cb06e8972f8527ae33a0fc6983dec8c5e62d2fc8",
-  "summary": "Clicker 0.4.0: токены доступа, серверный прогресс, рейтинги и магазин."
+  "download_url": "https://raw.githubusercontent.com/SenSeuShka/Clicker/test/releases/0.4.0/Clicker.luac",
+  "sha256": "f48e4db06018772721960be6e76b0f110243a138163aaae6a65e375fc2b231ee",
+  "bundle_url": "https://github.com/SenSeuShka/Clicker/raw/test/releases/0.4.0/Clicker-0.4.0-test.zip",
+  "assets_path": "ClickerData/assets/shop-icons",
+  "summary": "Clicker 0.4.0 test: 24 иконки магазина, адаптивная сетка 3/2/1 и стабильная синхронизация каждые 20 секунд."
 }
